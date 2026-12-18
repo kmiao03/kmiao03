@@ -1,22 +1,30 @@
-# Kexuan Miao (he / him)
+## Hi, I'm Kexuan Miao
 
-BSc CS @ UAlberta
+I study Computing Science at the **University of Alberta** in Canada. I’m interested in systems programming, AI infrastructure and LLM research.
 
-I'm currently located in Canada and looking for a full time position in software industry, with interest in system, database, and ai infrastructure.
+<samp><a href="https://kmiao03.github.io/">website</a> · <a href="https://kmiao03.github.io/blog/">blog</a> · <a href="https://www.linkedin.com/in/kexuan-miao">LinkedIn</a> · <a href="mailto:kmiao@ualberta.ca">kmiao@ualberta.ca</a></samp>
 
-Mandarin Chinese is my mother tongue, and I've been living in Canada for the past 8 years so I'm also proficient in English.
+### Engineering
 
-### Competitive Programming
+- **Stripe** · <samp>2026</samp> · I worked on checkout for nonprofits, including an option for donors to cover processing fees.
+- **VecML** · <samp>2025–26</samp> · I extended an in-memory key-value store in C++17 and built a SIEM backend for log ingestion and real-time threat detection.
 
-During my college years, I've spent quite some time on competitive programming. I did ICPC for 4 years, and competed online in Codeforces / AtCoder / Universal Cup and so on. Please don't hesitate to reach out if you are interested in teaming up for UCup or other CP-related discussion.
+I’m looking for a full-time software engineering role and open to research collaborations. Feel free to write in English or Mandarin.
 
-### Reading
+### Competitive programming
 
-I'm enthusiastic about reading, even more than programming. Big fan of scientific and detective novels. I also write personal blogs on technical topics and other thoughts emerged from my daily reading.
+I competed in ICPC for four years and qualified for the North America Championship in 2023, 2024 and 2025.
 
-### Favourite Books
+<samp><a href="https://github.com/kmiao03/competitive-programming-archive">contest archive</a> · <a href="https://github.com/kmiao03/kattis-codes">Kattis solutions</a> · <a href="https://codeforces.com/profile/kmiao">Codeforces</a></samp>
 
-- _Murder on the Orient Express_
-- _Steve Jobs by Walter Isaacson_
-- _Three-Body_
-- _Do Androids Dream of Electric Sheep?_
+### Recent writing
+
+I write about computing and the books I read. Two favourites are *Murder on the Orient Express* and *Do Androids Dream of Electric Sheep?*
+
+<!-- WRITING:START -->
+<p>
+  <samp>2026-11-13</samp> &nbsp; <a href="https://kmiao03.github.io/post/bo-ke-jian-jie.html" lang="zh-CN">博客简介</a>
+</p>
+<!-- WRITING:END -->
+
+<samp><a href="https://kmiao03.github.io/blog/">all posts →</a> · <a href="https://kmiao03.github.io/rss.xml">RSS</a></samp>
