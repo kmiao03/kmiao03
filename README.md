@@ -23,6 +23,7 @@ I write about computing and the books I read. Two favourites are *Murder on the 
 
 <!-- WRITING:START -->
 <p>
+  <samp>2026-12-30</samp> &nbsp; <a href="https://kmiao03.github.io/blog/2/" lang="en">Practical Guide: Implement your CHIP-8 Emulator</a><br>
   <samp>2026-11-13</samp> &nbsp; <a href="https://kmiao03.github.io/post/bo-ke-jian-jie.html" lang="zh-CN">博客简介</a>
 </p>
 <!-- WRITING:END -->
