@@ -23,11 +23,11 @@ I write about computing and the books I read. Two favourites are *Murder on the 
 
 <!-- WRITING:START -->
 <p>
+  <samp>2026-12-31</samp> &nbsp; <a href="https://kmiao03.github.io/blog/12/" lang="en">One search, 32 clicks and a stray space</a><br>
   <samp>2026-12-30</samp> &nbsp; <a href="https://kmiao03.github.io/blog/2/" lang="en">Practical Guide: Implement your CHIP-8 Emulator</a><br>
   <samp>2026-11-13</samp> &nbsp; <a href="https://kmiao03.github.io/post/bo-ke-jian-jie.html" lang="zh-CN">博客简介</a><br>
   <samp>2025-11-11</samp> &nbsp; <a href="https://kmiao03.github.io/blog/11/" lang="zh-CN">Codeforces Round 1063 (Div.2) 题解</a><br>
-  <samp>2024-04-25</samp> &nbsp; <a href="https://kmiao03.github.io/blog/10/" lang="en">Codeforces Round 940 (Div. 2) and CodeCraft-23 (contest id: 1957)</a><br>
-  <samp>2023-11-14</samp> &nbsp; <a href="https://kmiao03.github.io/blog/9/" lang="en">Kattis - Jewelry Box</a>
+  <samp>2024-04-25</samp> &nbsp; <a href="https://kmiao03.github.io/blog/10/" lang="en">Codeforces Round 940 (Div. 2) and CodeCraft-23 (contest id: 1957)</a>
 </p>
 <!-- WRITING:END -->
 
