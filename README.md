@@ -1,6 +1,6 @@
 ## Hi, I'm Kexuan Miao
 
-I study Computing Science at the **University of Alberta** in Canada. I’m interested in systems programming, AI infrastructure and LLM research.
+I study Computing Science at the **University of Alberta** in Canada. I’m interested in systems programming and AI safety research.
 
 <samp><a href="https://kmiao03.github.io/">website</a> · <a href="https://kmiao03.github.io/blog/">blog</a> · <a href="https://www.linkedin.com/in/kexuan-miao">LinkedIn</a> · <a href="mailto:kmiao@ualberta.ca">kmiao@ualberta.ca</a></samp>
 
@@ -8,8 +8,6 @@ I study Computing Science at the **University of Alberta** in Canada. I’m inte
 
 - **Stripe** · <samp>2026</samp> · I worked on checkout for nonprofits, including an option for donors to cover processing fees.
 - **VecML** · <samp>2025–26</samp> · I extended an in-memory key-value store in C++17 and built a SIEM backend for log ingestion and real-time threat detection.
-
-I’m looking for a full-time software engineering role and open to research collaborations. Feel free to write in English or Mandarin.
 
 ### Competitive programming
 
